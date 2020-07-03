@@ -20,3 +20,7 @@ Important: Doubleclick on vsix file didn't work! Install via **Visual Studio Cod
 - Check the correct path to your browser.
 
 ![vscode-isg-cnc-settings-browser](uploads/fce1c4174132ffdf2230e9cede292309/vscode-isg-cnc-settings-browser.png)
+
+- Choose your favorite color theme
+
+
