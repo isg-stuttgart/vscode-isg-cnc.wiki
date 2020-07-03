@@ -23,4 +23,4 @@ Important: Doubleclick on vsix file didn't work! Install via **Visual Studio Cod
 
 - Choose your favorite color theme
 
-
+![vscode-isg-cnc-change-color-theme](uploads/61fbe46ec2d0bb965a9e4ef0058d7533/vscode-isg-cnc-change-color-theme.png)
