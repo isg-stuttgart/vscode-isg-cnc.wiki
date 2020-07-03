@@ -11,5 +11,10 @@ Important: Doubleclick on vsix file didn't work! Install via **Visual Studio Cod
 
 ### Configuration
 
+![vscode-isg-cnc-settings](uploads/28480fd4a38b9986e01e47367f437e1b/vscode-isg-cnc-settings.png)
+
 - Check the correct path to your documentaion.
+![vscode-isg-cnc-settings-documentation](uploads/57c4d4ddde9601991266b3141ddab9f3/vscode-isg-cnc-settings-documentation.png)
+
 - Check the correct path to your browser.
+![vscode-isg-cnc-settings-browser](uploads/fce1c4174132ffdf2230e9cede292309/vscode-isg-cnc-settings-browser.png)
