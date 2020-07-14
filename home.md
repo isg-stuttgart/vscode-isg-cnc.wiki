@@ -11,15 +11,15 @@ Important: Doubleclick on vsix file didn't work! Install via **Visual Studio Cod
 
 ### Configuration
 
-<img src=http://gitlab.isg.lan/kernel/vscode-isg-cnc/-/tree/master/images/vscode-isg-cnc-settings.png width=800)
+<img src=http://gitlab.isg.lan/kernel/vscode-isg-cnc/-/raw/master/images/vscode-isg-cnc-settings.png width=800>
 
 - Check the correct path to your documentaion.
 
-<img src=http://gitlab.isg.lan/kernel/vscode-isg-cnc/-/tree/master/images/vscode-isg-cnc-settings-documentation.png width=800>
+<img src=http://gitlab.isg.lan/kernel/vscode-isg-cnc/-/raw/master/images/vscode-isg-cnc-settings-documentation.png width=800>
 
 - Check the correct path to your browser.
 
-<img src=http://gitlab.isg.lan/kernel/vscode-isg-cnc/-/tree/master/images/vscode-isg-cnc-settings-browser.png width=800>
+<img src=http://gitlab.isg.lan/kernel/vscode-isg-cnc/-/raw/master/images/vscode-isg-cnc-settings-browser.png width=800>
 
 - Choose your favorite color theme
 
