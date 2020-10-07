@@ -1,5 +1,7 @@
 # vscode-isg-cnc
 
+[[_TOC_]]
+
 ## Getting started
 
 ### Installation
@@ -24,3 +26,12 @@ Important: Doubleclick on vsix file didn't work! Install via **Visual Studio Cod
 - Choose your favorite color theme
 
 <img src=http://gitlab.isg.lan/kernel/vscode-isg-cnc/-/raw/master/images/vscode-isg-cnc-change-color-theme.png width=800>
+
+### Development
+
+- For genrating the plugin package local you need to install following software:
+  - nodejs - To install nodejs you need a setup file from nodejs website
+  - vsce - To install vsce you need a internet connection and the command `npm install -g vsce` in terminal
+
+- Command to generate package:
+  `vsce package --baseContentUrl https://none --baseImagesUrl https://none`
