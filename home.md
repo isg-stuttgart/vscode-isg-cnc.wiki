@@ -30,8 +30,9 @@ Important: Doubleclick on vsix file didn't work! Install via **Visual Studio Cod
 ### Development
 
 - For genrating the plugin package local you need to install following software:
-  - nodejs - To install nodejs you need a setup file from nodejs website
-  - vsce - To install vsce you need a internet connection and the command `npm install -g vsce` in terminal
+  - nodejs - To install nodejs you need the current setup file (v14.13.1) from nodejs.org website.
+  - vsce - To install vsce offline you need a tar archiv of the vsce npm package (for example copy vsce-1.81.1.tgz at the moment from X:\User\AHafner\Visual Studio Code Stuff\npm packages), change to the directory of the archive and command `npm install -g vsce-1.81.1.tgz` in the terminal.
+  - copy the node_modules (at the moment from X:\User\AHafner\Visual Studio Code Stuff\npm packages and extract) to the project directory. Important: node_modules contains all npm packages so we dont need to download. Extract direct to Project directory (not node_modules/node_modules/...).
 
-- Command to generate package:
+- Command to generate the package locally:
   `vsce package --baseContentUrl https://none --baseImagesUrl https://none`
