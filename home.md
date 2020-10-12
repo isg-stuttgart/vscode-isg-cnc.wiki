@@ -32,9 +32,9 @@ Important: Doubleclick on vsix file didn't work! Install via **Visual Studio Cod
 - For develop or genrating the plugin package local you need to install following software:
   - Install Visual Studio Code.
   - nodejs - To install nodejs you need the current setup file (v14.13.1) from nodejs.org website.
-  - vsce - To install vsce offline you need a tar archiv of the vsce npm package (for example copy vsce-1.81.1.tgz at the moment from X:\User\AHafner\Visual Studio Code Stuff\npm packages), change to the directory of the archive and command `npm install -g vsce-1.81.1.tgz` in the terminal for installing vsce tool globally.
+  - vsce - To install vsce offline you need a tar archiv of the vsce npm package ([vsce-1.81.1.tgz](uploads/092ceac3a96e7af12e23617d8e8af995/vsce-1.81.1.tgz)), change to the directory of the archive and command `npm install -g vsce-1.81.1.tgz` in the terminal for installing vsce tool globally.
   - Clone vscode-isg-cnc project.
-  - copy the node_modules (at the moment from X:\User\AHafner\Visual Studio Code Stuff\npm packages and extract) to the project directory. Important: node_modules contains all used npm packages so we dont need to download. Extract direct to Project directory (not node_modules/node_modules/... only one depth node_modules).
+  - copy the node_modules ([node_modules.7z](uploads/088abefc1187a76bf687ebb8d8f5add4/node_modules.7z)) to the project directory and extract. Important: Extract direct to Project directory (not node_modules/node_modules/... only one depth node_modules).
 
 - Command to generate the package locally:
   `vsce package --baseContentUrl https://none --baseImagesUrl https://none`
