@@ -13,11 +13,11 @@ Important: Doubleclick on vsix file didn't work! Install via **Visual Studio Cod
 
 <img src=https://github.com/isg-stuttgart/vscode-isg-cnc/blob/master/images/vscode-isg-cnc-settings.png width=800>
 
-- Check the correct path to your documentaion.
+- Check the correct path to your documentaion. For example [ISG Onlinedocumentation](https://www.isg-stuttgart.de/kernel-html5/)
 
 <img src=https://github.com/isg-stuttgart/vscode-isg-cnc/blob/master/images/vscode-isg-cnc-settings-documentation.png width=800>
 
-- Check the correct path to your browser.
+- Check the correct path to your browser for linux or windows.
 
 <img src=https://github.com/isg-stuttgart/vscode-isg-cnc/blob/master/images/vscode-isg-cnc-settings-browser.png width=800>
 
