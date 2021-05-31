@@ -5,7 +5,7 @@
 ### Installation
 
 - Install Visual Studio Code first.
-- Install Extension vscode-isg-cnc-VERSIONNUMBER.vsix (for example: vscode-isg-cnc-0.2.1.vsix)
+- Install Extension vscode-isg-cnc-VERSIONNUMBER.vsix (for example: vscode-isg-cnc-X.X.X.vsix)
 
 Important: Doubleclick on vsix file didn't work! Install via **Visual Studio Code - Extensions - ... - Install from VSIX...**
 
