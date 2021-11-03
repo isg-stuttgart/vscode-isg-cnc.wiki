@@ -11,16 +11,16 @@ Important: Doubleclick on vsix file didn't work! Install via **Visual Studio Cod
 
 ### Configuration
 
-<img src=https://github.com/isg-stuttgart/vscode-isg-cnc/blob/master/images/vscode-isg-cnc-settings.png width=800>
+![settings](https://github.com/isg-stuttgart/vscode-isg-cnc/blob/main/images/vscode-isg-cnc-settings.png)
 
-- Check the correct path to your documentaion. For example [ISG Onlinedocumentation](https://www.isg-stuttgart.de/kernel-html5/)
+- Check the correct path to your documentation. For example [ISG Onlinedocumentation](https://www.isg-stuttgart.de/kernel-html5/)
 
-<img src=https://github.com/isg-stuttgart/vscode-isg-cnc/blob/master/images/vscode-isg-cnc-settings-documentation.png width=800>
+![settings documentation](https://github.com/isg-stuttgart/vscode-isg-cnc/blob/main/images/vscode-isg-cnc-settings-documentation.png)
 
 - Check the correct path to your browser for linux or windows.
 
-<img src=https://github.com/isg-stuttgart/vscode-isg-cnc/blob/master/images/vscode-isg-cnc-settings-browser.png width=800>
+![settings browser](https://github.com/isg-stuttgart/vscode-isg-cnc/blob/main/images/vscode-isg-cnc-settings-browser.png)
 
 - Choose your favorite color theme
 
-<img src=https://github.com/isg-stuttgart/vscode-isg-cnc/blob/master/images/vscode-isg-cnc-change-color-theme.png width=800>
+![change color theme](https://github.com/isg-stuttgart/vscode-isg-cnc/blob/main/images/vscode-isg-cnc-change-color-theme.png)
