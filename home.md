@@ -27,7 +27,8 @@ You can change some more settings, the shown settings are the default settings:
 ![settings](https://github.com/isg-stuttgart/vscode-isg-cnc/blob/develop/images/vscode-isg-cnc_settings.png)
 
 - You can reset every setting by clicking the marked button and choose reset setting.  
-![reset settings](https://github.com/isg-stuttgart.de/blob/develop/images/vscode-isg-cnc_reset_setting.png)
+
+![reset settings](https://github.com/isg-stuttgart/vscode-isg-cnc/blob/develop/images/vscode-isg-cnc_reset_setting.png)
 
 - Check the correct path to your documentation. [Default is ISG online documentation](https://www.isg-stuttgart.de/kernel-html5/)
 
