@@ -42,3 +42,9 @@ After the installation you should select a color theme. You can choose isg-dark 
 
 ![settings browser](https://github.com/isg-stuttgart/vscode-isg-cnc/blob/develop/images/vscode-isg-cnc_browser_settings.png)
 
+## FAQ
+
+1. I have installed the extension, but the syntax highlighting is not correct. What can I do?  
+
+- We use a separate scope namespace for syntax highlighting. Please set the color theme in the extension settings to isg-dark or isg-light.  
+  [See also color theme settings](https://github.com/isg-stuttgart/vscode-isg-cnc/wiki/home/_edit#color-theme)
