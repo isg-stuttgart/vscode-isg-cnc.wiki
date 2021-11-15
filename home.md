@@ -5,11 +5,22 @@
 ### Installation
 
 - Install Visual Studio Code first.
-- Install Extension vscode-isg-cnc-VERSIONNUMBER.vsix (for example: vscode-isg-cnc-X.X.X.vsix)
+- Install the extension.
 
-Important: Doubleclick on vsix file didn't work! Install via **Visual Studio Code - Extensions - ... - Install from VSIX...**
+There are two ways to do that:\
+
+1. You can install the extension in the Visual Studio Code extension manager by searching for isg-cnc.
+1. If you dont have internet on the computer zou are want to install the extension you can download the vsix file and install Extension vscode-isg-cnc-<VERSIONNUMBER>.vsix (for example: vscode-isg-cnc-0.2.4.vsix) from Marketplaces.
+
+Downloadlinks:  
+[Visual Studio Code Marketplace - vscode-isg-cnc](https://marketplace.visualstudio.com/items?itemName=isg-cnc.vscode-isg-cnc&ssr=false#overview)  
+[Open VSX Registry - vscode-isg-cnc](https://open-vsx.org/extension/isg-cnc/vscode-isg-cnc)  
+
+Important: Doubleclick on vsix file didn't work! Install inside Visual Studio Code via **Visual Studio Code - Extensions - ... - Install from VSIX...**
 
 ### Configuration
+
+After the installation you should select a color theme. You can choose isg-dark or isg-light so that the syntax highlighting is displayed correctly. Because we use our own scope names. 
 
 ![settings](https://github.com/isg-stuttgart/vscode-isg-cnc/blob/main/images/vscode-isg-cnc-settings.png)
 
