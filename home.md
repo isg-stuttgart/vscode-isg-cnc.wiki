@@ -20,18 +20,20 @@ Important: Doubleclick on vsix file didn't work! Install inside Visual Studio Co
 
 ### Configuration
 
-After the installation you should select a color theme. You can choose isg-dark or isg-light so that the syntax highlighting is displayed correctly. Because we use our own scope names. 
+After the installation you should select a color theme. You can choose isg-dark or isg-light so that the syntax highlighting is displayed correctly. Because we use our own scope names.  
 
-![settings](https://github.com/isg-stuttgart/vscode-isg-cnc/blob/main/images/vscode-isg-cnc-settings.png)
+You can change some more settings:  
 
-- Check the correct path to your documentation. For example [ISG Onlinedocumentation](https://www.isg-stuttgart.de/kernel-html5/)
+![settings](https://github.com/isg-stuttgart/vscode-isg-cnc/blob/develop/images/vscode-isg-cnc-settings.png)
 
-![settings documentation](https://github.com/isg-stuttgart/vscode-isg-cnc/blob/main/images/vscode-isg-cnc-settings-documentation.png)
+- Check the correct path to your documentation. [Default is ISG online documentation](https://www.isg-stuttgart.de/kernel-html5/)
+
+![settings documentation](https://github.com/isg-stuttgart/vscode-isg-cnc/blob/develop/images/vscode-isg-cnc_documentation_settings.png)
 
 - Check the correct path to your browser for linux or windows.
 
-![settings browser](https://github.com/isg-stuttgart/vscode-isg-cnc/blob/main/images/vscode-isg-cnc-settings-browser.png)
+![settings browser](https://github.com/isg-stuttgart/vscode-isg-cnc/blob/develop/images/vscode-isg-cnc_browser_settings.png)
 
 - Choose your favorite color theme
 
-![change color theme](https://github.com/isg-stuttgart/vscode-isg-cnc/blob/main/images/vscode-isg-cnc-change-color-theme.png)
+![change color theme](https://github.com/isg-stuttgart/vscode-isg-cnc/blob/develop/images/vscode-isg-cnc-change-color-theme.png)
