@@ -22,9 +22,9 @@ Important: Doubleclick on vsix file didn't work! Install inside Visual Studio Co
 
 After the installation you should select a color theme. You can choose isg-dark or isg-light so that the syntax highlighting is displayed correctly. Because we use our own scope names.  
 
-You can change some more settings:  
+You can change some more settings, the shown settings are the default settings (you can rollback to default settings in extension manager isg-cnc settings):  
 
-![settings](https://github.com/isg-stuttgart/vscode-isg-cnc/blob/develop/images/vscode-isg-cnc-settings.png)
+![settings](https://github.com/isg-stuttgart/vscode-isg-cnc/blob/develop/images/vscode-isg-cnc_settings.png)
 
 - Check the correct path to your documentation. [Default is ISG online documentation](https://www.isg-stuttgart.de/kernel-html5/)
 
