@@ -47,6 +47,21 @@ Because of plug-in specific syntax highlighting (we use own scope names) you sho
 
 ![settings browser](https://github.com/isg-stuttgart/vscode-isg-cnc/blob/develop/images/vscode-isg-cnc_browser_settings.png)
 
+## Developement
+
+### Getting started
+
+To develop the extension node js is necessary. This can be downloaded from https://nodejs.org/en/. 
+
+The only thing to do before start developing is to run `npm install` in a terminal in the root folder of the repo.
+
+### Debugging and Deployment
+
+- To debug the extension you can start the debugger of VS-Code.
+- To deploy a new extension vsce is necessary
+   - run `npm install -g vsce`
+   - run `vsce package` to generate the vsix file
+
 ## FAQ
 
 1. I have installed the extension, but the syntax highlighting is not correct. What can I do?  
